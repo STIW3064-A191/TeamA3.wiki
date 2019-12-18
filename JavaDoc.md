@@ -1,1 +1,1 @@
-[CLICK HERE](https://stiw3064-a191.github.io/TeamA3/JavaDoc/index.html) to view JavaDoc.
+[CLICK HERE](https://stiw3064-a191.github.io/TeamA3/JavaDoc/A3_Documentation/index.html) to view JavaDoc.
